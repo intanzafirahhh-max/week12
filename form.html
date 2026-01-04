@@ -1,0 +1,115 @@
+<html>
+<head>
+<title>HTML Form</title>
+	<script src="script.js" defer></script>
+</head>
+<body id="page">
+
+<body>
+<body id="page">
+<h1>Welcome to HTML Form</h1>
+<button style= "color:purple; background-color:#E6E6FA" onclick="mula()">
+Start Now</button><br>
+<button style= " background-color:purple" onclick="darkMode()">
+darkMode</button><br>
+<button style= "background-color:#E6E6FA" onclick="LightMode()">
+LightMode</button><br>
+
+<button onclick= "increaseText()"> Large Text</button>
+<button onclick= "decreaseText()"> Small Text</button>
+
+<form onsubmit="hantar(); return false;">
+
+<label for="nama">Name: </label>
+<input type="text" id="nama" placeholder="Your Name"><br><br>
+
+<label for="phone">Phone Number: </label>
+<input type="number" id="phone" placeholder="Your Phone Number"><br><br>
+
+<label for="pass">Password</label>
+<input type="password" id="pass"placeholder="Your password"><br><br>
+
+<label for="email">Email</label>
+<input type="email" id="Email" placeholder="Your Email"><br><br>
+
+<label for="umur">Age</label>
+<input type="number" id="Umur" min="15" max="1000" placeholder= "Your age on 1st March 2025"><br><br>
+
+<label for="birthday">Birthdate</label>
+<input type="date" id="Birthdate"> <br><br>
+
+<label for="category">Select for Category</label><br>
+     <input type="radio" id="Student" name="Category"> 
+	 <label for="student">Students</label>
+	 <input type="radio" id="Lectures" name="Category"> 
+	 <label for="Lectures">Lectures</label>
+	 <input type="radio" id="Parents" name="Category">
+	 <label for="Parents">Parents</label>
+	 <input type="radio" id="Others" name="Category"> 
+	 <label for="Others">Others</label>
+	 <br><br>
+	 
+<label for="Level">Student Year</label>
+      <select id="Level">
+	    <option value="Part1">Part 1</option>
+		<option value="Part2">Part 2</option>
+		<option value="Part3">Part 3</option>
+		<option value="Part4">Part 4</option>
+		<option value="Part5">Part 5</option>
+		<option value="Part6">Part 6</option>
+	  </select> <br><br>
+	  
+<label for="Comment">Enter Your Comment</label><br>
+<textarea id="Comment" rows="4" cols="30" placeholder="Leave your comment"></textarea>
+
+<label for="doc">Upload your proof</label>
+<input type="file" id="doc"> <br><br>
+
+<label for="Color">Choose Your Color</label>
+<input type="color" id="color"> <br><br>
+
+<br><br>
+<input type="Submit">
+<button type="submit">Hantar</button>
+<input type="Reset">
+
+</form>
+<h3> Submitted Info</h3>
+<p id="result"></p>
+
+<h1>VIDEO IN HTML</h1>
+<video width="750" height="480" controls>
+   <source src="peristiwasong.mp4">
+</video>
+
+<script>
+alert ("Welcome to my page")
+function mula(){
+	alert ("Start filling the form");}
+function hantar(){
+	var nama=document.getElementById("nama").value;
+	var phone=document.getElementById("phone").value;
+	alert ("Terima Kasih "+nama+" We will contact you on " +phone); 
+	document.getElementById("result").innerHTML="Terima Kasih "+nama+" We will contact you on" +phone; 
+	}
+	function darkMode(){
+	document.getElementById("page").style.backgroundColor="#5D2F77";
+	document.getElementById("page").style.backgroundColor="#5D2F77";
+	document.getElementById("page").style.color="#E9B3FB";
+	}
+	function LightMode(){
+	document.getElementById("page").style.backgroundColor="#E6E6FA";
+	document.getElementById("page").style.color="purple";
+	}
+	
+function increaseText () {
+	document.getElementById("page").
+	style.fontSize="26px"; }
+	
+function decreaseText () {
+	document.getElementById("page").
+	style.fontSize="10px"; }
+	
+</script>
+</body>
+</html>
